@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports - BRILLIANCE ACADEMY</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Top Contact Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="contact-info">
+                <a href="tel:8501800842"><i class="fas fa-phone"></i> 8501800842</a>
+                <a href="mailto:brillianceacademy@gmail.com"><i class="fas fa-envelope"></i>
+                    brillianceacademy@gmail.com</a>
+            </div>
+            <div class="social-links">
+                <a href="https://www.instagram.com/brilliance_academy7?igsh=MXRtdWExeWlqeG83dQ==" target="_blank"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-google-play"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header with Logo and Navigation -->
+    <header class="header inner-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="BRILLIANCE ACADEMY Logo">
+                <div class="logo-text">
+                    <span class="logo-main">BRILLIANCE</span>
+                    <span class="logo-sub">ACADEMY</span>
+                </div>
+            </a>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li class="dropdown">
+                        <a href="academics.html">Academics <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="academics.html#tuition">Tuition (5-10 Standards)</a>
+                            <div class="sub-dropdown">
+                                <a href="academics.html#plus-one-two">+1 and +2 <i class="fas fa-chevron-right"></i></a>
+                                <div class="sub-dropdown-content">
+                                    <a href="academics.html#jee-mains">JEE Mains</a>
+                                    <a href="academics.html#jee-advanced">JEE Advanced</a>
+                                    <a href="academics.html#neet">NEET</a>
+                                    <a href="academics.html#eapcet">EAPCET</a>
+                                </div>
+                            </div>
+                            <a href="academics.html#competitive-exams">Competitive Exams</a>
+                            <a href="academics.html#faculty">Faculty</a>
+                        </div>
+                    </li>
+                    <li><a href="sports.html" class="active">Sports</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li class="dropdown" id="memberDropdown">
+                        <a href="#members"><i class="fas fa-user-circle"></i> <span id="memberLabel">Members</span></a>
+                        <div class="dropdown-content" id="memberMenu">
+                            <a href="login.html" id="navLogin">Login</a>
+                            <a href="register.html" id="navRegister">Register</a>
+                            <a href="#" id="navLogout" style="display:none">Logout</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li class="mobile-dropdown">
+                <a href="academics.html">Academics <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-submenu">
+                    <li><a href="academics.html#tuition">Tuition (5-10)</a></li>
+                    <li><a href="academics.html#plus-one-two">+1 and +2</a></li>
+                    <li><a href="academics.html#competitive-exams">Competitive Exams</a></li>
+                    <li><a href="academics.html#faculty">Faculty</a></li>
+                </ul>
+            </li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li class="mobile-dropdown">
+                <a href="#members">Members <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-submenu" id="mobileMemberMenu">
+                    <li><a href="login.html" class="mobile-nav-login">Login</a></li>
+                    <li><a href="register.html" class="mobile-nav-register">Register</a></li>
+                    <li><a href="#" class="mobile-nav-logout" style="display:none">Logout</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header sports-header">
+        <div class="page-header-content">
+            <h1>Sports Excellence</h1>
+            <p>Building Winners - From Classroom to Competition Ground</p>
+        </div>
+    </section>
+
+    <!-- Page Navigation -->
+    <div class="page-nav">
+        <div class="container">
+            <a href="#archery" class="page-nav-link active">Archery</a>
+            <a href="#achievements" class="page-nav-link">Achievements</a>
+            <a href="#enroll" class="page-nav-link">Enroll</a>
+        </div>
+    </div>
+
+    <!-- Archery Section -->
+    <section id="archery" class="content-section page-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Archery Program</h2>
+                <div class="underline"></div>
+                <p class="section-subtitle">Precision, Focus, and Excellence in Archery</p>
+            </div>
+            <div class="sports-hero">
+                <div class="sports-hero-content">
+                    <div class="sports-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>State-of-the-Art Archery Training</h3>
+                    <p>Our archery program at Brilliance Academy is designed to nurture talent and build champions.
+                        With professional coaching, modern facilities, and a structured training curriculum, we
+                        help students develop precision, patience, and mental focus through the ancient art of
+                        archery.</p>
+                    <p>Whether you're a beginner or an aspiring competitive archer, our program caters to all skill
+                        levels with personalized training approaches.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Archery Features -->
+    <section class="content-section bg-light page-section">
+        <div class="container">
+            <div class="archery-features">
+                <div class="archery-feature">
+                    <div class="archery-feature-icon">
+                        <i class="fas fa-user-friends"></i>
+                    </div>
+                    <h4>Expert Coaches</h4>
+                    <p>Trained and certified archery coaches with years of competitive experience</p>
+                </div>
+                <div class="archery-feature">
+                    <div class="archery-feature-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h4>Modern Equipment</h4>
+                    <p>Professional-grade bows, arrows, and safety gear for all age groups</p>
+                </div>
+                <div class="archery-feature">
+                    <div class="archery-feature-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h4>Structured Training</h4>
+                    <p>Systematic curriculum covering technique, fitness, and mental preparation</p>
+                </div>
+                <div class="archery-feature">
+                    <div class="archery-feature-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h4>Competition Ready</h4>
+                    <p>Regular participation in state and national level tournaments</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sports Achievements -->
+    <section id="achievements" class="content-section bg-gradient page-section">
+        <div class="container">
+            <div class="section-header light">
+                <h2>Sports Achievements</h2>
+                <div class="underline light"></div>
+            </div>
+            <div class="sports-achievements">
+                <div class="sports-achievement">
+                    <div class="achievement-number">
+                        <span class="counter" data-target="25">0</span>+
+                    </div>
+                    <p>State Level Medals</p>
+                </div>
+                <div class="sports-achievement">
+                    <div class="achievement-number">
+                        <span class="counter" data-target="8">0</span>+
+                    </div>
+                    <p>National Participants</p>
+                </div>
+                <div class="sports-achievement">
+                    <div class="achievement-number">
+                        <span class="counter" data-target="50">0</span>+
+                    </div>
+                    <p>Trained Archers</p>
+                </div>
+                <div class="sports-achievement">
+                    <div class="achievement-number">
+                        <span class="counter" data-target="5">0</span>+
+                    </div>
+                    <p>Years of Excellence</p>
+                </div>
+            </div>
+            <div class="achievement-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">2024</div>
+                    <div class="timeline-content">
+                        <h4>National Championship</h4>
+                        <p>Our archers secured positions in national level archery championship</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2023</div>
+                    <div class="timeline-content">
+                        <h4>State Championship Winners</h4>
+                        <p>Multiple gold and silver medals in state archery championships</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2022</div>
+                    <div class="timeline-content">
+                        <h4>Best Sports Institution</h4>
+                        <p>Awarded Best Sports Training Institution at district level</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enroll Section -->
+    <section id="enroll" class="content-section page-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Join Our Sports Program</h2>
+                <div class="underline"></div>
+                <p class="section-subtitle">Start Your Journey to Becoming a Champion</p>
+            </div>
+            <div class="enroll-content">
+                <div class="enroll-info">
+                    <h3>What's Included</h3>
+                    <ul class="enroll-list">
+                        <li><i class="fas fa-check-circle"></i> Professional coaching from certified trainers</li>
+                        <li><i class="fas fa-check-circle"></i> Access to all sports facilities</li>
+                        <li><i class="fas fa-check-circle"></i> Competition exposure and guidance</li>
+                        <li><i class="fas fa-check-circle"></i> Safety equipment and gear</li>
+                        <li><i class="fas fa-check-circle"></i> Regular assessments and progress tracking</li>
+                        <li><i class="fas fa-check-circle"></i> Mental conditioning sessions</li>
+                    </ul>
+                    <div class="enroll-cta">
+                        <a href="contact.html" class="btn-primary">Contact Us to Enroll</a>
+                    </div>
+                </div>
+                <div class="enroll-form-preview">
+                    <div class="form-preview">
+                        <h4>Age Groups</h4>
+                        <div class="age-groups">
+                            <span class="age-badge">8-12 Years</span>
+                            <span class="age-badge">13-17 Years</span>
+                            <span class="age-badge">18+ Years</span>
+                        </div>
+                        <h4>Training Schedule</h4>
+                        <p>Morning and Evening batches available</p>
+                        <p>Weekdays and Weekend options</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page Navigation -->
+    <div class="page-nav-footer">
+        <div class="container">
+            <a href="academics.html" class="page-nav-btn prev">
+                <i class="fas fa-arrow-left"></i> Previous: Academics
+            </a>
+            <a href="contact.html" class="page-nav-btn">
+                Next: Contact Us <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Brilliance Academy</h3>
+                    <p>Nurturing Future Leaders Through Excellence in Education</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="academics.html">Academics</a></li>
+                        <li><a href="sports.html">Sports</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 8501800842</li>
+                        <li><i class="fas fa-envelope"></i> brillianceacademy@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> India</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+    <script>
+        // Counter animation for sports achievements
+        const counters = document.querySelectorAll('.counter');
+        const speed = 200;
+
+        const animateCounter = (counter) => {
+            const target = +counter.getAttribute('data-target');
+            const count = +counter.innerText;
+            const inc = target / speed;
+
+            if (count < target) {
+                counter.innerText = Math.ceil(count + inc);
+                setTimeout(() => animateCounter(counter), 1);
+            } else {
+                counter.innerText = target;
+            }
+        };
+
+        const observerOptions = {
+            threshold: 0.5
+        };
+
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounter(entry.target);
+                    counterObserver.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        counters.forEach(counter => {
+            counterObserver.observe(counter);
+        });
+    </script>
+</body>
+
+</html>

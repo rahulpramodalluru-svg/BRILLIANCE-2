@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - BRILLIANCE ACADEMY</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Top Contact Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="contact-info">
+                <a href="tel:8501800842"><i class="fas fa-phone"></i> 8501800842</a>
+                <a href="mailto:brillianceacademy@gmail.com"><i class="fas fa-envelope"></i>
+                    brillianceacademy@gmail.com</a>
+            </div>
+            <div class="social-links">
+                <a href="https://www.instagram.com/brilliance_academy7?igsh=MXRtdWExeWlqeG83dQ==" target="_blank"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-google-play"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header with Logo and Navigation -->
+    <header class="header inner-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="BRILLIANCE ACADEMY Logo">
+                <div class="logo-text">
+                    <span class="logo-main">BRILLIANCE</span>
+                    <span class="logo-sub">ACADEMY</span>
+                </div>
+            </a>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li class="dropdown">
+                        <a href="academics.html">Academics <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="academics.html#tuition">Tuition (5-10 Standards)</a>
+                            <div class="sub-dropdown">
+                                <a href="academics.html#plus-one-two">+1 and +2 <i class="fas fa-chevron-right"></i></a>
+                                <div class="sub-dropdown-content">
+                                    <a href="academics.html#jee-mains">JEE Mains</a>
+                                    <a href="academics.html#jee-advanced">JEE Advanced</a>
+                                    <a href="academics.html#neet">NEET</a>
+                                    <a href="academics.html#eapcet">EAPCET</a>
+                                </div>
+                            </div>
+                            <a href="academics.html#competitive-exams">Competitive Exams</a>
+                            <a href="academics.html#faculty">Faculty</a>
+                        </div>
+                    </li>
+                    <li><a href="sports.html">Sports</a></li>
+                    <li><a href="contact.html" class="active">Contact Us</a></li>
+                    <li class="dropdown" id="memberDropdown">
+                        <a href="#members"><i class="fas fa-user-circle"></i> <span id="memberLabel">Members</span></a>
+                        <div class="dropdown-content" id="memberMenu">
+                            <a href="login.html" id="navLogin">Login</a>
+                            <a href="register.html" id="navRegister">Register</a>
+                            <a href="#" id="navLogout" style="display:none">Logout</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li class="mobile-dropdown">
+                <a href="academics.html">Academics <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-submenu">
+                    <li><a href="academics.html#tuition">Tuition (5-10)</a></li>
+                    <li><a href="academics.html#plus-one-two">+1 and +2</a></li>
+                    <li><a href="academics.html#competitive-exams">Competitive Exams</a></li>
+                    <li><a href="academics.html#faculty">Faculty</a></li>
+                </ul>
+            </li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li class="mobile-dropdown">
+                <a href="#members">Members <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-submenu" id="mobileMemberMenu">
+                    <li><a href="login.html" class="mobile-nav-login">Login</a></li>
+                    <li><a href="register.html" class="mobile-nav-register">Register</a></li>
+                    <li><a href="#" class="mobile-nav-logout" style="display:none">Logout</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header contact-header">
+        <div class="page-header-content">
+            <h1>Contact Us</h1>
+            <p>Get in Touch with Brilliance Academy</p>
+        </div>
+    </section>
+
+    <!-- Page Navigation -->
+    <div class="page-nav">
+        <div class="container">
+            <a href="#contact-form" class="page-nav-link active">Send Message</a>
+            <a href="#contact-info" class="page-nav-link">Contact Info</a>
+            <a href="#location" class="page-nav-link">Location</a>
+            <a href="#faq" class="page-nav-link">FAQ</a>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact-form" class="content-section page-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Send Us a Message</h2>
+                <div class="underline"></div>
+                <p class="section-subtitle">We'd love to hear from you. Send us a message and we'll respond as soon as
+                    possible.</p>
+            </div>
+            <div class="contact-form-container">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contactName">Full Name *</label>
+                            <input type="text" id="contactName" name="name" required placeholder="Enter your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address *</label>
+                            <input type="email" id="contactEmail" name="email" required placeholder="Enter your email">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contactPhone">Phone Number</label>
+                            <input type="tel" id="contactPhone" name="phone" placeholder="Enter your phone number">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Subject *</label>
+                            <select id="contactSubject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="admission">Admission Inquiry</option>
+                                <option value="academics">Academic Programs</option>
+                                <option value="sports">Sports Programs</option>
+                                <option value="fees">Fee Structure</option>
+                                <option value="schedule">Class Schedule</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">Your Message *</label>
+                        <textarea id="contactMessage" name="message" required rows="5"
+                            placeholder="Enter your message here..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary submit-btn">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info -->
+    <section id="contact-info" class="content-section bg-light page-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Information</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="contact-info-grid">
+                <div class="contact-info-card">
+                    <div class="contact-info-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h4>Our Location</h4>
+                    <p>Brilliance Academy<br>India</p>
+                </div>
+                <div class="contact-info-card">
+                    <div class="contact-info-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h4>Phone Number</h4>
+                    <p><a href="tel:8501800842">8501800842</a></p>
+                    <p class="sub-info">Mon-Sat: 8:00 AM - 8:00 PM</p>
+                </div>
+                <div class="contact-info-card">
+                    <div class="contact-info-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h4>Email Address</h4>
+                    <p><a href="mailto:brillianceacademy@gmail.com">brillianceacademy@gmail.com</a></p>
+                    <p class="sub-info">We reply within 24 hours</p>
+                </div>
+                <div class="contact-info-card">
+                    <div class="contact-info-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h4>Office Hours</h4>
+                    <p>Monday - Saturday</p>
+                    <p class="sub-info">8:00 AM - 8:00 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="content-section page-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Find Us</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="location-content">
+                <div class="location-map">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <h4>Map Location</h4>
+                        <p>Visit us at our campus for a tour</p>
+                        <a href="https://maps.google.com" target="_blank" class="btn-secondary">
+                            <i class="fas fa-external-link-alt"></i> Open in Google Maps
+                        </a>
+                    </div>
+                </div>
+                <div class="location-directions">
+                    <h3>Directions</h3>
+                    <div class="direction-item">
+                        <i class="fas fa-car"></i>
+                        <div>
+                            <h4>By Car</h4>
+                            <p>Easy access from main road. Parking available on premises.</p>
+                        </div>
+                    </div>
+                    <div class="direction-item">
+                        <i class="fas fa-bus"></i>
+                        <div>
+                            <h4>By Bus</h4>
+                            <p>Well connected by public transport. Bus stop within walking distance.</p>
+                        </div>
+                    </div>
+                    <div class="direction-item">
+                        <i class="fas fa-train"></i>
+                        <div>
+                            <h4>By Train</h4>
+                            <p>Railway station nearby. Auto/Taxi available from station.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="content-section bg-light page-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What are the admission requirements?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Students need to fill out an admission form and provide their previous academic records.
+                            For intermediate programs, we conduct a simple assessment test. Contact us for specific
+                            requirements based on the program.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What are the fee details?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Fee structure varies based on the program and standard. We offer flexible payment options.
+                            Please contact our office or visit us for detailed fee information for your specific
+                            program.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What are the class timings?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer multiple batches including morning (6 AM - 10 AM) and evening (4 PM - 8 PM).
+                            Specific timings depend on the program and standard. Weekend batches are also available for
+                            certain courses.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Do you provide study materials?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, comprehensive study materials, practice papers, and test series are provided as part of
+                            the course. Study materials are tailored to the specific exam patterns and curriculum.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can I join sports programs separately?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, our sports programs (especially archery) are available as standalone programs. You can
+                            enroll in sports training regardless of whether you're enrolled in our academic programs.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page Navigation -->
+    <div class="page-nav-footer">
+        <div class="container">
+            <a href="sports.html" class="page-nav-btn prev">
+                <i class="fas fa-arrow-left"></i> Previous: Sports
+            </a>
+            <a href="about.html" class="page-nav-btn">
+                <i class="fas fa-home"></i> Back to Home
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Brilliance Academy</h3>
+                    <p>Nurturing Future Leaders Through Excellence in Education</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="academics.html">Academics</a></li>
+                        <li><a href="sports.html">Sports</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 8501800842</li>
+                        <li><i class="fas fa-envelope"></i> brillianceacademy@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> India</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+    <script src="contact.js"></script>
+</body>
+
+</html>

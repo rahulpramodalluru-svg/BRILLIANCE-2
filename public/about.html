@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - BRILLIANCE ACADEMY</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Top Contact Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="contact-info">
+                <a href="tel:8501800842"><i class="fas fa-phone"></i> 8501800842</a>
+                <a href="mailto:brillianceacademy@gmail.com"><i class="fas fa-envelope"></i>
+                    brillianceacademy@gmail.com</a>
+            </div>
+            <div class="social-links">
+                <a href="https://www.instagram.com/brilliance_academy7?igsh=MXRtdWExeWlqeG83dQ==" target="_blank"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-google-play"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header with Logo and Navigation -->
+    <header class="header inner-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="BRILLIANCE ACADEMY Logo">
+                <div class="logo-text">
+                    <span class="logo-main">BRILLIANCE</span>
+                    <span class="logo-sub">ACADEMY</span>
+                </div>
+            </a>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About Us</a></li>
+                    <li class="dropdown">
+                        <a href="academics.html">Academics <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="academics.html#tuition">Tuition (5-10 Standards)</a>
+                            <div class="sub-dropdown">
+                                <a href="academics.html#plus-one-two">+1 and +2 <i class="fas fa-chevron-right"></i></a>
+                                <div class="sub-dropdown-content">
+                                    <a href="academics.html#jee-mains">JEE Mains</a>
+                                    <a href="academics.html#jee-advanced">JEE Advanced</a>
+                                    <a href="academics.html#neet">NEET</a>
+                                    <a href="academics.html#eapcet">EAPCET</a>
+                                </div>
+                            </div>
+                            <a href="academics.html#competitive-exams">Competitive Exams</a>
+                            <a href="academics.html#faculty">Faculty</a>
+                        </div>
+                    </li>
+                    <li><a href="sports.html">Sports</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li class="dropdown">
+                        <a href="#members"><i class="fas fa-user-circle"></i> Members</a>
+                        <div class="dropdown-content">
+                            <a href="login.html">Login</a>
+                            <a href="register.html">Register</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li class="mobile-dropdown">
+                <a href="academics.html">Academics <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-submenu">
+                    <li><a href="academics.html#tuition">Tuition (5-10)</a></li>
+                    <li><a href="academics.html#plus-one-two">+1 and +2</a></li>
+                    <li><a href="academics.html#competitive-exams">Competitive Exams</a></li>
+                    <li><a href="academics.html#faculty">Faculty</a></li>
+                </ul>
+            </li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li class="mobile-dropdown">
+                <a href="#members">Members <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-submenu">
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="register.html">Register</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1>About Our Academy</h1>
+            <p>Building Tomorrow's Leaders Today</p>
+        </div>
+    </section>
+
+    <!-- Page Navigation -->
+    <div class="page-nav">
+        <div class="container">
+            <a href="#about-academy" class="page-nav-link active">About Academy</a>
+            <a href="#vision-mission" class="page-nav-link">Vision & Mission</a>
+            <a href="#chairman" class="page-nav-link">Chairman's Message</a>
+            <a href="#achievements" class="page-nav-link">Achievements</a>
+        </div>
+    </div>
+
+    <!-- About Our Academy -->
+    <section id="about-academy" class="content-section page-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Our Academy</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="images/office.jpg" alt="Brilliance Academy">
+                    <div class=\'placeholder-img\'><i class=\'fas fa-building\'></i></div>'">
+                </div>
+                <div class="about-text">
+                    <h3>Building Tomorrow's Leaders Today</h3>
+                    <p>Brilliance Academy stands as a beacon of educational excellence, dedicated to nurturing young
+                        minds and shaping futures. Established with a vision to provide holistic education, we blend
+                        traditional values with modern pedagogical approaches.</p>
+                    <p>Our institution has consistently demonstrated commitment to academic rigor, character
+                        development, and extracurricular excellence. We believe in creating an environment where every
+                        student can discover their potential and pursue their dreams with confidence.</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check-circle"></i> State-of-the-art infrastructure</li>
+                        <li><i class="fas fa-check-circle"></i> Experienced and dedicated faculty</li>
+                        <li><i class="fas fa-check-circle"></i> Individual attention to every student</li>
+                        <li><i class="fas fa-check-circle"></i> Comprehensive development programs</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section id="vision-mission" class="content-section bg-light page-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Vision & Mission</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="vm-container">
+                <div class="vm-card vision">
+                    <div class="vm-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>To be a premier educational institution that transforms students into confident, compassionate,
+                        and competent individuals ready to meet global challenges while rooted in Indian values.</p>
+                </div>
+                <div class="vm-card mission">
+                    <div class="vm-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>To provide comprehensive education that develops intellectual curiosity, critical thinking, and
+                        character. We are committed to nurturing each student's unique talents through innovative
+                        teaching methods and a supportive learning environment.</p>
+                </div>
+            </div>
+            <div class="values-grid">
+                <div class="value-item">
+                    <i class="fas fa-heart"></i>
+                    <h4>Integrity</h4>
+                    <p>Building character through ethical practices</p>
+                </div>
+                <div class="value-item">
+                    <i class="fas fa-lightbulb"></i>
+                    <h4>Innovation</h4>
+                    <p>Embracing modern educational approaches</p>
+                </div>
+                <div class="value-item">
+                    <i class="fas fa-users"></i>
+                    <h4>Inclusivity</h4>
+                    <p>Every student matters, every dream counts</p>
+                </div>
+                <div class="value-item">
+                    <i class="fas fa-chart-line"></i>
+                    <h4>Excellence</h4>
+                    <p>Striving for the highest standards</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chairman's Message -->
+    <section id="chairman" class="content-section page-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Chairman's Message</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="chairman-content">
+                <div class="chairman-image">
+                    <img src="images/chairman.jpg" alt="Chairman"
+                        onerror="this.parentElement.innerHTML='<div class=\'placeholder-img chairman\'><i class=\'fas fa-user-tie\'></i></div>'">
+
+                </div>
+                <div class="chairman-message">
+                    <blockquote>
+                        <i class="fas fa-quote-left"></i>
+                        <p>Education is not just about filling minds with facts, but about lighting fires and opening
+                            minds to wonder. At Brilliance Academy, we are dedicated to igniting the passion for
+                            learning in every student who walks through our doors.</p>
+                        <p>Our journey has been one of dedication, innovation, and an unwavering commitment to
+                            excellence. We believe that every child possesses unique talents, and it is our privilege to
+                            help them discover and nurture these gifts.</p>
+                        <p>I am proud of what we have achieved, and excited about the bright future we are building
+                            together—one student, one dream, one success story at a time.</p>
+                    </blockquote>
+                    <div class="signature">
+                        <p class="name">A.F.Prem kumar</p>
+                        <p class="title"><b>CEO</b>[Brilliance Academy]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="content-section bg-gradient page-section">
+        <div class="container">
+            <div class="section-header light">
+                <h2>Our Achievements</h2>
+                <div class="underline light"></div>
+            </div>
+            <div class="achievements-tabs">
+                <button class="tab-btn active" onclick="showAchievementTab('academic')">Academic Achievements</button>
+                <button class="tab-btn" onclick="showAchievementTab('sports')">Sports Achievements</button>
+            </div>
+            <div id="academic-achievements" class="achievement-content active">
+                <div class="achievement-grid">
+                    <div class="achievement-card">
+                        <i class="fas fa-medal"></i>
+                        <h4>100% Results</h4>
+                        <p>Consistent 100% pass percentage in board examinations</p>
+                    </div>
+                    <div class="achievement-card">
+                        <i class="fas fa-star"></i>
+                        <h4>Top Ranks</h4>
+                        <p>Students securing top ranks in JEE, NEET, and EAPCET</p>
+                    </div>
+                    <div class="achievement-card">
+                        <i class="fas fa-trophy"></i>
+                        <h4>Olympiad Winners</h4>
+                        <p>Multiple medals in national and international olympiads</p>
+                    </div>
+                    <div class="achievement-card">
+                        <i class="fas fa-certificate"></i>
+                        <h4>Excellence Awards</h4>
+                        <p>Recognized for educational excellence by various authorities</p>
+                    </div>
+                </div>
+            </div>
+            <div id="sports-achievements" class="achievement-content">
+                <div class="achievement-grid">
+                    <div class="achievement-card">
+                        <i class="fas fa-archery"></i>
+                        <h4>Archery Champions</h4>
+                        <p>State and national level archery champions</p>
+                    </div>
+                    <div class="achievement-card">
+                        <i class="fas fa-running"></i>
+                        <h4>Track Stars</h4>
+                        <p>Excellence in athletics and running events</p>
+                    </div>
+                    <div class="achievement-card">
+                        <i class="fas fa-basketball"></i>
+                        <h4>Team Sports</h4>
+                        <p>Victories in various team sports competitions</p>
+                    </div>
+                    <div class="achievement-card">
+                        <i class="fas fa-award"></i>
+                        <h4>Sports Awards</h4>
+                        <p>Best Sports Institution awards at district and state level</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page Navigation -->
+    <div class="page-nav-footer">
+        <div class="container">
+            <a href="academics.html" class="page-nav-btn">
+                Next: Academics <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Brilliance Academy</h3>
+                    <p>Nurturing Future Leaders Through Excellence in Education</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="academics.html">Academics</a></li>
+                        <li><a href="sports.html">Sports</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 8501800842</li>
+                        <li><i class="fas fa-envelope"></i> brillianceacademy@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> India</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

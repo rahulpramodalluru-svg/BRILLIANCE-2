@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRILLIANCE ACADEMY - MCA Major Project Presentation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #1a1a2e;
+            overflow: hidden;
+        }
+
+        .presentation {
+            width: 100vw;
+            height: 100vh;
+            position: relative;
+        }
+
+        .slide {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            display: none;
+            padding: 40px 60px;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            color: white;
+        }
+
+        .slide.active {
+            display: flex;
+            flex-direction: column;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .slide-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .slide-number {
+            font-size: 14px;
+            color: #4ecca3;
+            background: rgba(78, 204, 163, 0.1);
+            padding: 8px 16px;
+            border-radius: 20px;
+        }
+
+        .slide-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, #4ecca3, #00d9ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            color: #4ecca3;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: #00d9ff;
+        }
+
+        p {
+            font-size: 1.3rem;
+            line-height: 1.8;
+            color: #b8b8b8;
+            margin-bottom: 15px;
+        }
+
+        .logo-text {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #4ecca3;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        ul li {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        ul li::before {
+            content: '\f00c';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: #4ecca3;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid rgba(78, 204, 163, 0.2);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: #4ecca3;
+            box-shadow: 0 10px 30px rgba(78, 204, 163, 0.2);
+        }
+
+        .feature-card i {
+            font-size: 2.5rem;
+            color: #4ecca3;
+            margin-bottom: 15px;
+        }
+
+        .feature-card h4 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: white;
+        }
+
+        .feature-card p {
+            font-size: 1rem;
+            color: #b8b8b8;
+        }
+
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .tech-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid rgba(78, 204, 163, 0.2);
+        }
+
+        .tech-item i {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        .tech-item.front i { color: #e34f26; }
+        .tech-item.back i { color: #339933; }
+        .tech-item.db i { color: #336791; }
+        .tech-item.sec i { color: #f0db4f; }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .highlight {
+            color: #4ecca3;
+            font-weight: 600;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .stat-box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid rgba(78, 204, 163, 0.2);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #4ecca3;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            color: #b8b8b8;
+            margin-top: 10px;
+        }
+
+        .program-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .program-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px 30px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            border-left: 4px solid #4ecca3;
+        }
+
+        .program-item i {
+            font-size: 1.5rem;
+            color: #4ecca3;
+        }
+
+        .security-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .security-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid rgba(78, 204, 163, 0.2);
+        }
+
+        .security-item i {
+            font-size: 2rem;
+            color: #4ecca3;
+            margin-bottom: 15px;
+        }
+
+        .security-item h4 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        .navigation {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 15px;
+            z-index: 100;
+        }
+
+        .nav-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: rgba(78, 204, 163, 0.2);
+            border: 2px solid #4ecca3;
+            color: #4ecca3;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .nav-btn:hover {
+            background: #4ecca3;
+            color: #1a1a2e;
+        }
+
+        .slide-indicator {
+            position: absolute;
+            bottom: 30px;
+            right: 60px;
+            font-size: 1rem;
+            color: #4ecca3;
+        }
+
+        .center-text {
+            text-align: center;
+        }
+
+        .center-text h1 {
+            font-size: 4rem;
+        }
+
+        .center-text p {
+            font-size: 1.5rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .table-info {
+            margin-top: 30px;
+        }
+
+        .table-info table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .table-info th, .table-info td {
+            padding: 15px 20px;
+            text-align: left;
+            border-bottom: 1px solid rgba(78, 204, 163, 0.2);
+        }
+
+        .table-info th {
+            background: rgba(78, 204, 163, 0.1);
+            color: #4ecca3;
+            font-size: 1.1rem;
+        }
+
+        .table-info td {
+            font-size: 1.1rem;
+            color: #b8b8b8;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .contact-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid rgba(78, 204, 163, 0.2);
+        }
+
+        .contact-item i {
+            font-size: 2.5rem;
+            color: #4ecca3;
+            margin-bottom: 15px;
+        }
+
+        .thank-you h1 {
+            font-size: 5rem;
+        }
+
+        .facilities-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .facility-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid rgba(78, 204, 163, 0.2);
+        }
+
+        .facility-item i {
+            font-size: 2rem;
+            color: #4ecca3;
+            margin-bottom: 15px;
+        }
+
+        .achievements-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .achievement-stat {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid rgba(78, 204, 163, 0.2);
+        }
+
+        .achievement-stat .stat-number {
+            font-size: 2.5rem;
+        }
+
+        .slide.active .slide-content > div {
+            animation: slideUp 0.6s ease-out;
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="presentation">
+        <!-- Slide 1: Title -->
+        <div class="slide active">
+            <div class="slide-content center-text">
+                <div>
+                    <h1>BRILLIANCE ACADEMY</h1>
+                    <p style="color: #4ecca3; font-size: 1.8rem; margin-bottom: 30px;">MCA Major Project Presentation</p>
+                    <p>A Professional Educational Institution Website</p>
+                    <p style="margin-top: 50px;">Submitted by: MCA Student</p>
+                    <p>Academic Year: 2025-2026</p>
+                </div>
+            </div>
+            <div class="slide-number">Slide 1 / 15</div>
+        </div>
+
+        <!-- Slide 2: Project Overview -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Project Overview</h2>
+                <span class="slide-number">Slide 2 / 15</span>
+            </div>
+            <div class="slide-content">
+                <div class="two-column">
+                    <div>
+                        <h3>What is Brilliance Academy?</h3>
+                        <p>A comprehensive educational institution website featuring modern web technologies with a professional interface for students, parents, and administrators.</p>
+                        <br>
+                        <p><span class="highlight">Objective:</span> Create an interactive platform for academic information, program details, sports activities, and member management.</p>
+                    </div>
+                    <div>
+                        <div class="feature-grid" style="grid-template-columns: 1fr;">
+                            <div class="feature-card">
+                                <i class="fas fa-graduation-cap"></i>
+                                <h4>Educational Platform</h4>
+                                <p>Information about courses, programs, and sports</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Key Features -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Key Features</h2>
+                <span class="slide-number">Slide 3 / 15</span>
+            </div>
+            <div class="slide-content">
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-home"></i>
+                        <h4>Home Section</h4>
+                        <p>Image slider, statistics, call-to-action</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-info-circle"></i>
+                        <h4>About Us</h4>
+                        <p>Vision, Mission, Chairman's Message</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-book"></i>
+                        <h4>Academics</h4>
+                        <p>Tuition, +1/+2 Programs, Faculty</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-bullseye"></i>
+                        <h4>Sports</h4>
+                        <p>Archery Program, Facilities</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-envelope"></i>
+                        <h4>Contact Us</h4>
+                        <p>Form, Phone, Email, Address</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-users"></i>
+                        <h4>Members Area</h4>
+                        <p>Login, Register, Profile</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Technology Stack -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Technology Stack</h2>
+                <span class="slide-number">Slide 4 / 15</span>
+            </div>
+            <div class="slide-content">
+                <div class="tech-grid">
+                    <div class="tech-item front">
+                        <i class="fab fa-html5"></i>
+                        <h3 style="font-size: 1.5rem; margin-top: 10px;">HTML5</h3>
+                        <p>Structure</p>
+                    </div>
+                    <div class="tech-item front">
+                        <i class="fab fa-css3-alt"></i>
+                        <h3 style="font-size: 1.5rem; margin-top: 10px;">CSS3</h3>
+                        <p>Styling</p>
+                    </div>
+                    <div class="tech-item front">
+                        <i class="fab fa-js"></i>
+                        <h3 style="font-size: 1.5rem; margin-top: 10px;">JavaScript</h3>
+                        <p>ES6+</p>
+                    </div>
+                    <div class="tech-item back">
+                        <i class="fab fa-node-js"></i>
+                        <h3 style="font-size: 1.5rem; margin-top: 10px;">Node.js</h3>
+                        <p>Runtime</p>
+                    </div>
+                    <div class="tech-item back">
+                        <i class="fas fa-server"></i>
+                        <h3 style="font-size: 1.5rem; margin-top: 10px;">Express</h3>
+                        <p>Framework</p>
+                    </div>
+                    <div class="tech-item db">
+                        <i class="fas fa-database"></i>
+                        <h3 style="font-size: 1.5rem; margin-top: 10px;">PostgreSQL</h3>
+                        <p>Database</p>
+                    </div>
+                    <div class="tech-item sec">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3 style="font-size: 1.5rem; margin-top: 10px;">bcryptjs</h3>
+                        <p>Hashing</p>
+                    </div>
+                    <div class="tech-item sec">
+                        <i class="fas fa-helmet"></i>
+                        <h3 style="font-size: 1.5rem; margin-top: 10px;">Helmet</h3>
+                        <p>Security</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Home Page Features -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Home Page Features</h2>
+                <span class="slide-number">Slide 5 / 15</span>
+            </div>
+            <div class="slide-content">
+                <ul style="font-size: 1.4rem;">
+                    <li>Professional logo with click-to-home functionality</li>
+                    <li>Top contact bar with phone, email, and social links</li>
+                    <li>Responsive navigation menu with dropdowns</li>
+                    <li>Mobile-friendly hamburger menu</li>
+                    <li>Automatic image slider with 3 slides</li>
+                    <li>Navigation controls (arrows and dots)</li>
+                    <li>Call-to-action buttons</li>
+                    <li>Statistics showcase (students, awards, faculty, years)</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 6: About Us Section -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>About Us Section</h2>
+                <span class="slide-number">Slide 6 / 15</span>
+            </div>
+            <div class="slide-content">
+                <div class="two-column">
+                    <div>
+                        <ul style="font-size: 1.3rem;">
+                            <li>About Our Academy - Introduction</li>
+                            <li>Vision & Mission Statement</li>
+                            <li>Chairman's Message with photo placeholder</li>
+                            <li>Achievements with Academic & Sports tabs</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="feature-grid" style="grid-template-columns: 1fr 1fr;">
+                            <div class="feature-card">
+                                <i class="fas fa-eye"></i>
+                                <h4>Vision</h4>
+                                <p>Excellence in Education</p>
+                            </div>
+                            <div class="feature-card">
+                                <i class="fas fa-bullseye"></i>
+                                <h4>Mission</h4>
+                                <p>Nurturing Future Leaders</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Academics Section -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Academics Section</h2>
+                <span class="slide-number">Slide 7 / 15</span>
+            </div>
+            <div class="slide-content">
+                <div class="program-list">
+                    <div class="program-item">
+                        <i class="fas fa-school"></i>
+                        <span>Tuition for 5th to 10th Standard</span>
+                    </div>
+                    <div class="program-item">
+                        <i class="fas fa-flask"></i>
+                        <span>JEE Mains Preparation</span>
+                    </div>
+                    <div class="program-item">
+                        <i class="fas fa-atom"></i>
+                        <span>JEE Advanced</span>
+                    </div>
+                    <div class="program-item">
+                        <i class="fas fa-user-md"></i>
+                        <span>NEET Preparation</span>
+                    </div>
+                    <div class="program-item">
+                        <i class="fas fa-clipboard-list"></i>
+                        <span>EAPCET Exam</span>
+                    </div>
+                    <div class="program-item">
+                        <i class="fas fa-users"></i>
+                        <span>Faculty Showcase</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 8: Sports Section -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Sports Section - Archery Program</h2>
+                <span class="slide-number">Slide 8 / 15</span>
+            </div>
+            <div class="slide-content">
+                <div class="two-column">
+                    <div>
+                        <h3>Archery Program</h3>
+                        <p>State-of-the-art archery training with professional coaching and modern facilities.</p>
+                        <br>
+                        <ul style="font-size: 1.1rem;">
+                            <li>Expert certified coaches</li>
+                            <li>Modern equipment</li>
+                            <li>Structured training curriculum</li>
+                            <li>Competition ready program</li>
+                            <li>60-meter outdoor range</li>
+                            <li>Indoor practice area</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="achievements-stats" style="grid-template-columns: 1fr 1fr;">
+                            <div class="achievement-stat">
+                                <div class="stat-number" style="font-size: 2rem;">25+</div>
+                                <div class="stat-label">State Medals</div>
+                            </div>
+                            <div class="achievement-stat">
+                                <div class="stat-number" style="font-size: 2rem;">8+</div>
+                                <div class="stat-label">National Participants</div>
+                            </div>
+                            <div class="achievement-stat">
+                                <div class="stat-number" style="font-size: 2rem;">50+</div>
+                                <div class="stat-label">Trained Archers</div>
+                            </div>
+                            <div class="achievement-stat">
+                                <div class="stat-number" style="font-size: 2rem;">5+</div>
+                                <div class="stat-label">Years Excellence</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 9: Sports Facilities -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Sports Facilities</h2>
+                <span class="slide-number">Slide 9 / 15</span>
+            </div>
+            <div class="slide-content">
+                <div class="facilities-grid">
+                    <div class="facility-item">
+                        <i class="fas fa-archway"></i>
+                        <h4>Archery Range</h4>
+                        <p>60-meter outdoor range with multiple target lanes</p>
+                    </div>
+                    <div class="facility-item">
+                        <i class="fas fa-tools"></i>
+                        <h4>Equipment Storage</h4>
+                        <p>Secure storage for bows, arrows, and safety gear</p>
+                    </div>
+                    <div class="facility-item">
+                        <i class="fas fa-warehouse"></i>
+                        <h4>Indoor Practice</h4>
+                        <p>Covered practice space for training</p>
+                    </div>
+                    <div class="facility-item">
+                        <i class="fas fa-heartbeat"></i>
+                        <h4>Fitness Center</h4>
+                        <p>Modern gym for strength training</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 10: Contact & Members Area -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Contact & Members Area</h2>
+                <span class="slide-number">Slide 10 / 15</span>
+            </div>
+            <div class="slide-content">
+                <div class="two-column">
+                    <div>
+                        <h3>Contact Information</h3>
+                        <ul style="font-size: 1.1rem;">
+                            <li><i class="fas fa-phone" style="margin-right: 10px;"></i> 8501800842</li>
+                            <li><i class="fas fa-envelope" style="margin-right: 10px;"></i> brillianceacademy@gmail.com</li>
+                            <li><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> Academy Location</li>
+                            <li><i class="fab fa-instagram" style="margin-right: 10px;"></i> @brilliance_academy7</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Members Area Features</h3>
+                        <div class="feature-grid" style="grid-template-columns: 1fr 1fr;">
+                            <div class="feature-card">
+                                <i class="fas fa-user-plus"></i>
+                                <h4>Registration</h4>
+                            </div>
+                            <div class="feature-card">
+                                <i class="fas fa-sign-in-alt"></i>
+                                <h4>Login</h4>
+                            </div>
+                            <div class="feature-card">
+                                <i class="fas fa-user-circle"></i>
+                                <h4>Profile</h4>
+                            </div>
+                            <div class="feature-card">
+                                <i class="fas fa-sign-out-alt"></i>
+                                <h4>Logout</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 11: Database Schema -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Database Schema</h2>
+                <span class="slide-number">Slide 11 / 15</span>
+            </div>
+            <div class="slide-content">
+                <div class="table-info">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Table Name</th>
+                                <th>Columns</th>
+                                <th>Description</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="highlight">users</span></td>
+                                <td>id, username, email, password_hash, created_at</td>
+                                <td>Registered users</td>
+                            </tr>
+                            <tr>
+                                <td><span class="highlight">sessions</span></td>
+                                <td>sid, user_id, expires_at</td>
+                                <td>User sessions</td>
+                            </tr>
+                            <tr>
+                                <td><span class="highlight">admin_users</span></td>
+                                <td>id, username, password_hash</td>
+                                <td>Admin accounts</td>
+                            </tr>
+                            <tr>
+                                <td><span class="highlight">contact_messages</span></td>
+                                <td>id, name, email, message, created_at</td>
+                                <td>Contact form submissions</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 12: Security Features -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Security Features</h2>
+                <span class="slide-number">Slide 12 / 15</span>
+            </div>
+            <div class="slide-content">
+                <div class="security-grid">
+                    <div class="security-item">
+                        <i class="fas fa-clock"></i>
+                        <h4>Rate Limiting</h4>
+                        <p>5 attempts per 15 minutes on auth endpoints</p>
+                    </div>
+                    <div class="security-item">
+                        <i class="fas fa-check-circle"></i>
+                        <h4>Input Validation</h4>
+                        <p>Email format, password strength requirements</p>
+                    </div>
+                    <div class="security-item">
+                        <i class="fas fa-lock"></i>
+                        <h4>Password Hashing</h4>
+                        <p>bcrypt with 12 rounds</p>
+                    </div>
+                    <div class="security-item">
+                        <i class="fas fa-shield-virus"></i>
+                        <h4>Security Headers</h4>
+                        <p>Helmet.js for XSS protection</p>
+                    </div>
+                    <div class="security-item">
+                        <i class="fas fa-cookie"></i>
+                        <h4>Session Security</h4>
+                        <p>HttpOnly, SameSite strict cookies</p>
+                    </div>
+                    <div class="security-item">
+                        <i class="fas fa-sanitizer"></i>
+                        <h4>XSS Prevention</h4>
+                        <p>Output encoding</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 13: API Endpoints -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>API Endpoints</h2>
+                <span class="slide-number">Slide 13 / 15</span>
+            </div>
+            <div class="slide-content">
+                <div class="table-info">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Method</th>
+                                <th>Endpoint</th>
+                                <th>Description</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="highlight">POST</span></td>
+                                <td>/api/register</td>
+                                <td>User registration</td>
+                            </tr>
+                            <tr>
+                                <td><span class="highlight">POST</span></td>
+                                <td>/api/login</td>
+                                <td>User login</td>
+                            </tr>
+                            <tr>
+                                <td><span class="highlight">POST</span></td>
+                                <td>/api/logout</td>
+                                <td>User logout</td>
+                            </tr>
+                            <tr>
+                                <td><span class="highlight">GET</span></td>
+                                <td>/api/profile</td>
+                                <td>Get user profile</td>
+                            </tr>
+                            <tr>
+                                <td><span class="highlight">POST</span></td>
+                                <td>/api/contact</td>
+                                <td>Submit contact form</td>
+                            </tr>
+                            <tr>
+                                <td><span class="highlight">POST</span></td>
+                                <td>/api/admin/login</td>
+                                <td>Admin login</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 14: Installation & Statistics -->
+        <div class="slide">
+            <div class="slide-header">
+                <h2>Installation & Statistics</h2>
+                <span class="slide-number">Slide 14 / 15</span>
+            </div>
+            <div class="slide-content">
+                <div class="two-column">
+                    <div>
+                        <h3>Installation Steps</h3>
+                        <ol style="font-size: 1.1rem; line-height: 2; padding-left: 20px;">
+                            <li>Install PostgreSQL</li>
+                            <li>Configure .env file</li>
+                            <li>Create database</li>
+                            <li>Run npm install</li>
+                            <li>Run npm start</li>
+                            <li>Access http://localhost:3000</li>
+                        </ol>
+                    </div>
+                    <div>
+                        <h3>Project Statistics</h3>
+                        <div class="stats-grid" style="grid-template-columns: 1fr 1fr;">
+                            <div class="stat-box">
+                                <div class="stat-number">6</div>
+                                <div class="stat-label">Sections</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-number">8+</div>
+                                <div class="stat-label">Technologies</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-number">6</div>
+                                <div class="stat-label">API Endpoints</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-number">4</div>
+                                <div class="stat-label">DB Tables</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 15: Thank You -->
+        <div class="slide">
+            <div class="slide-content center-text thank-you">
+                <div>
+                    <h1>Thank You!</h1>
+                    <p style="color: #4ecca3; font-size: 1.8rem; margin-top: 30px;">Questions?</p>
+                    <br><br>
+                    <p><i class="fas fa-envelope"></i> brillianceacademy@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> 8501800842</p>
+                    <p><i class="fab fa-instagram"></i> @brilliance_academy7</p>
+                </div>
+            </div>
+            <div class="slide-number">Slide 15 / 15</div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="navigation">
+            <button class="nav-btn" onclick="prevSlide()"><i class="fas fa-chevron-left"></i></button>
+            <button class="nav-btn" onclick="nextSlide()"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            slides[index].classList.add('active');
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            showSlide(currentSlide);
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            showSlide(currentSlide);
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === ' ') {
+                nextSlide();
+            } else if (e.key === 'ArrowLeft') {
+                prevSlide();
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - BRILLIANCE ACADEMY</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="admin-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="admin-body">
+    <!-- Admin Sidebar -->
+    <aside class="admin-sidebar" id="adminSidebar">
+        <div class="sidebar-header">
+            <img src="images/logo.png" alt="BRILLIANCE ACADEMY Logo" class="sidebar-logo">
+            <div class="sidebar-title">
+                <span class="logo-main">BRILLIANCE</span>
+                <span class="logo-sub">ADMIN</span>
+            </div>
+            <button class="sidebar-toggle" aria-label="Toggle sidebar menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li class="nav-item active" data-section="dashboard">
+                    <a href="#dashboard">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-item" data-section="users">
+                    <a href="members.html">
+                        <i class="fas fa-users"></i>
+                        <span>Members</span>
+                    </a>
+                </li>
+                <li class="nav-item" data-section="contacts">
+                    <a href="contactMessages.html">
+                        <i class="fas fa-envelope"></i>
+                        <span>Contact Messages</span>
+                    </a>
+                </li>
+                <li class="nav-item" data-section="analytics">
+                    <a href="analytics.html">
+                        <i class="fas fa-chart-bar"></i>
+                        <span>Analytics</span>
+                    </a>
+                </li>
+                <li class="nav-item" data-section="pending">
+                    <a href="#pending">
+                        <i class="fas fa-user-clock"></i>
+                        <span>Pending Approvals</span>
+                        <span class="badge" id="pendingCount">0</span>
+                    </a>
+                </li>
+                <li class="nav-divider"></li>
+                <!-- <li class="nav-item">
+                    <a href="index.html">
+                        <i class="fas fa-globe"></i>
+                        <span>View Website</span>
+                    </a>
+                </li> -->
+                <li class="nav-item logout">
+                    <a href="#">
+                        <i class="fas fa-sign-out-alt"></i>
+                        <span>Logout</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- Admin Main Content -->
+    <main class="admin-main" id="adminMain">
+        <!-- Top Bar -->
+        <header class="admin-topbar">
+            <div class="topbar-left">
+                <button class="mobile-sidebar-toggle" aria-label="Toggle sidebar menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h1 class="page-title" id="pageTitle">Dashboard</h1>
+            </div>
+            <div class="topbar-right">
+                <div class="admin-profile">
+                    <div class="admin-avatar">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <div class="admin-info">
+                        <span class="admin-name">Administrator</span>
+                        <span class="admin-role">Super Admin</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dashboard Section -->
+        <section class="admin-content active" id="dashboardSection">
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number" id="totalUsers">0</span>
+                        <span class="stat-label">Total Members</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number" id="totalMessages">0</span>
+                        <span class="stat-label">Contact Messages</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number" id="newToday">0</span>
+                        <span class="stat-label">New Today</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number" id="activeUsers">0</span>
+                        <span class="stat-label">This Month</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="quick-actions">
+                <h2><i class="fas fa-bolt"></i> Quick Actions</h2>
+                <div class="action-buttons">
+                    <a href="members.html" class="action-btn">
+                        <i class="fas fa-user-plus"></i>
+                        <span>View Members</span>
+                    </a>
+                    <a href="contactMessages.html" class="action-btn">
+                        <i class="fas fa-inbox"></i>
+                        <span>Check Messages</span>
+                    </a>
+                    <a href="index.html" class="action-btn">
+                        <i class="fas fa-external-link-alt"></i>
+                        <span>Visit Website</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Recent Activity -->
+            <div class="recent-activity">
+                <h2><i class="fas fa-history"></i> Recent Activity</h2>
+                <div class="activity-list" id="recentActivity">
+                    <div class="activity-item">
+                        <div class="activity-icon">
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+                        <div class="activity-content">
+                            <p>No recent activity to show</p>
+                            <span class="activity-time">Start managing your academy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Users Section -->
+        <section class="admin-content" id="usersSection">
+            <div class="section-header">
+                <h2><i class="fas fa-users"></i> Member Management</h2>
+                <div class="header-actions">
+                    <button class="btn-refresh">
+                        <i class="fas fa-sync-alt"></i> Refresh
+                    </button>
+                </div>
+            </div>
+
+            <!-- Search and Filter -->
+            <div class="search-filter-bar">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="userSearchInput" placeholder="Search members...">
+                </div>
+                <div class="filter-options">
+                    <select id="userSortBy" aria-label="Sort users by">
+                        <option value="newest">Newest First</option>
+                        <option value="oldest">Oldest First</option>
+                        <option value="name">Name (A-Z)</option>
+                        <option value="email">Email</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Users Table -->
+            <div class="data-table-container">
+                <table class="data-table" id="usersTable">
+                     <thead>
+                         <tr>
+                             <th><input type="checkbox" id="selectAllUsers" aria-label="Select all users"></th>
+                             <th>ID</th>
+                             <th>Name</th>
+                             <th>Email</th>
+                             <th>Phone</th>
+                             <th>Joined</th>
+                             <th>Status</th>
+                             <th>Actions</th>
+                         </tr>
+                     </thead>
+                    <tbody id="usersTableBody">
+                         <tr>
+                             <td colspan="8" class="loading-cell">
+                                 <i class="fas fa-spinner fa-spin"></i> Loading members...
+                             </td>
+                         </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination" id="usersPagination">
+                <button class="page-btn" id="prevUserBtn">
+                    <i class="fas fa-chevron-left"></i> Previous
+                </button>
+                <span class="page-info" id="userPageInfo">Page 1 of 1</span>
+                <button class="page-btn" id="nextUserBtn">
+                    Next <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- Pending Approvals Section -->
+        <section class="admin-content" id="pendingSection">
+            <div class="section-header">
+                <h2><i class="fas fa-user-clock"></i> Pending User Approvals</h2>
+                <div class="header-actions">
+                    <button class="btn-refresh">
+                        <i class="fas fa-sync-alt"></i> Refresh
+                    </button>
+                </div>
+            </div>
+
+            <!-- Pending Users Table -->
+            <div class="data-table-container">
+                <table class="data-table" id="pendingTable">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Registered</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="pendingTableBody">
+                        <tr>
+                            <td colspan="6" class="loading-cell">
+                                <i class="fas fa-spinner fa-spin"></i> Loading pending users...
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Contacts Section -->
+        <section class="admin-content" id="contactsSection">
+            <div class="section-header">
+                <h2><i class="fas fa-envelope"></i> Contact Messages</h2>
+                <div class="header-actions">
+                    <button class="btn-refresh">
+                        <i class="fas fa-sync-alt"></i> Refresh
+                    </button>
+                </div>
+            </div>
+
+            <!-- Filter by Status -->
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">
+                    All <span id="allCount">0</span>
+                </button>
+                <button class="filter-tab" data-filter="new">
+                    New <span id="newCount">0</span>
+                </button>
+                <button class="filter-tab" data-filter="read">
+                    Read <span id="readCount">0</span>
+                </button>
+                <button class="filter-tab" data-filter="replied">
+                    Replied <span id="repliedCount">0</span>
+                </button>
+            </div>
+
+            <!-- Contacts List -->
+            <div class="contacts-container" id="contactsContainer">
+                <div class="loading-contacts">
+                    <i class="fas fa-spinner fa-spin"></i> Loading messages...
+                </div>
+            </div>
+
+            <!-- Contact Detail Modal -->
+            <div class="modal" id="contactModal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Message Details</h3>
+                        <button class="modal-close" aria-label="Close modal">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body" id="contactModalBody">
+                        <!-- Content will be loaded dynamically -->
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn-secondary">Close</button>
+                        <button class="btn-primary" id="markRepliedBtn">
+                            <i class="fas fa-check"></i> Mark as Replied
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Analytics Section -->
+        <section class="admin-content" id="analyticsSection">
+            <div class="section-header">
+                <h2><i class="fas fa-chart-bar"></i> Analytics & Reports</h2>
+            </div>
+
+            <div class="analytics-grid">
+                <div class="analytics-card">
+                    <h3><i class="fas fa-user-plus"></i> Member Growth</h3>
+                    <div class="chart-placeholder">
+                        <p>Member registration chart will appear here</p>
+                        <small>Data visualization coming soon</small>
+                    </div>
+                </div>
+                <div class="analytics-card">
+                    <h3><i class="fas fa-envelope-open-text"></i> Message Trends</h3>
+                    <div class="chart-placeholder">
+                        <p>Contact message trends will appear here</p>
+                        <small>Data visualization coming soon</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="summary-report">
+                <h3><i class="fas fa-file-alt"></i> Summary Report</h3>
+                <div class="report-content" id="summaryReport">
+                    <div class="report-item">
+                        <span class="report-label">Total Members:</span>
+                        <span class="report-value" id="reportTotalUsers">0</span>
+                    </div>
+                    <div class="report-item">
+                        <span class="report-label">Total Messages:</span>
+                        <span class="report-value" id="reportTotalMessages">0</span>
+                    </div>
+                    <div class="report-item">
+                        <span class="report-label">Unread Messages:</span>
+                        <span class="report-value" id="reportUnreadMessages">0</span>
+                    </div>
+                    <div class="report-item">
+                        <span class="report-label">Last Updated:</span>
+                        <span class="report-value" id="reportLastUpdated">-</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Toast Notification -->
+    <div id="adminToast" class="admin-toast"></div>
+
+    <!-- Confirmation Modal -->
+    <div class="modal" id="confirmModal">
+        <div class="modal-content modal-small">
+            <div class="modal-header">
+                <h3 id="confirmTitle">Confirm Action</h3>
+                <button class="modal-close" aria-label="Close modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p id="confirmMessage">Are you sure you want to proceed?</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-secondary">Cancel</button>
+                <button class="btn-danger" id="confirmBtn">
+                    <i class="fas fa-trash"></i> Confirm
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+
+</html>

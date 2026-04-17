@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <!-- Background Circle -->
+  <circle cx="150" cy="150" r="145" fill="#f5f5f5" stroke="#ddd" stroke-width="2"/>
+  
+  <!-- Laurel Wreath Left -->
+  <g fill="#1a1a1a">
+    <ellipse cx="75" cy="150" rx="8" ry="25" transform="rotate(-30 75 150)"/>
+    <ellipse cx="82" cy="125" rx="7" ry="20" transform="rotate(-45 82 125)"/>
+    <ellipse cx="90" cy="105" rx="6" ry="18" transform="rotate(-60 90 105)"/>
+    <ellipse cx="100" cy="88" rx="5" ry="15" transform="rotate(-75 100 88)"/>
+    <ellipse cx="112" cy="75" rx="4" ry="12" transform="rotate(-90 112 75)"/>
+    <ellipse cx="78" cy="175" rx="7" ry="20" transform="rotate(-15 78 175)"/>
+    <ellipse cx="88" cy="195" rx="6" ry="18" transform="rotate(0 88 195)"/>
+    <ellipse cx="100" cy="212" rx="5" ry="15" transform="rotate(15 100 212)"/>
+    <ellipse cx="115" cy="225" rx="4" ry="12" transform="rotate(30 115 225)"/>
+    <!-- Leaf details -->
+    <ellipse cx="70" cy="140" rx="3" ry="8" transform="rotate(-40 70 140)"/>
+    <ellipse cx="72" cy="160" rx="3" ry="8" transform="rotate(-20 72 160)"/>
+  </g>
+  
+  <!-- Laurel Wreath Right -->
+  <g fill="#1a1a1a">
+    <ellipse cx="225" cy="150" rx="8" ry="25" transform="rotate(30 225 150)"/>
+    <ellipse cx="218" cy="125" rx="7" ry="20" transform="rotate(45 218 125)"/>
+    <ellipse cx="210" cy="105" rx="6" ry="18" transform="rotate(60 210 105)"/>
+    <ellipse cx="200" cy="88" rx="5" ry="15" transform="rotate(75 200 88)"/>
+    <ellipse cx="188" cy="75" rx="4" ry="12" transform="rotate(90 188 75)"/>
+    <ellipse cx="222" cy="175" rx="7" ry="20" transform="rotate(15 222 175)"/>
+    <ellipse cx="212" cy="195" rx="6" ry="18" transform="rotate(0 212 195)"/>
+    <ellipse cx="200" cy="212" rx="5" ry="15" transform="rotate(-15 200 212)"/>
+    <ellipse cx="185" cy="225" rx="4" ry="12" transform="rotate(-30 185 225)"/>
+    <!-- Leaf details -->
+    <ellipse cx="230" cy="140" rx="3" ry="8" transform="rotate(40 230 140)"/>
+    <ellipse cx="228" cy="160" rx="3" ry="8" transform="rotate(20 228 160)"/>
+  </g>
+  
+  <!-- Lighthouse Base -->
+  <g fill="#1a1a1a">
+    <!-- Tower base -->
+    <polygon points="150,240 125,240 130,200 170,200 175,240"/>
+    <!-- Tower mid section -->
+    <rect x="132" y="160" width="36" height="40"/>
+    <!-- Tower top section -->
+    <rect x="135" y="130" width="30" height="30"/>
+    <!-- Lantern room base -->
+    <rect x="132" y="120" width="36" height="10"/>
+    <!-- Lantern room -->
+    <rect x="135" y="105" width="30" height="15"/>
+    <!-- Roof -->
+    <polygon points="150,85 135,105 165,105"/>
+    <!-- Small window -->
+    <rect x="145" y="220" width="10" height="15" fill="#fff"/>
+    <!-- Door arch -->
+    <path d="M 142 240 L 142 225 Q 150 218 158 225 L 158 240 Z" fill="#fff"/>
+  </g>
+  
+  <!-- Lighthouse details -->
+  <g fill="#1a1a1a">
+    <!-- Horizontal stripes on tower -->
+    <rect x="130" y="175" width="40" height="3" fill="#fff" opacity="0.3"/>
+    <rect x="132" y="185" width="36" height="3" fill="#fff" opacity="0.3"/>
+    <rect x="132" y="210" width="36" height="3" fill="#fff" opacity="0.3"/>
+    <rect x="132" y="220" width="36" height="3" fill="#fff" opacity="0.3"/>
+    <!-- Gallery railing -->
+    <rect x="130" y="125" width="40" height="2"/>
+    <rect x="128" y="127" width="44" height="2"/>
+    <!-- Roof detail -->
+    <circle cx="150" cy="92" r="3"/>
+    <!-- Weather vane -->
+    <line x1="150" y1="85" x2="150" y2="75" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="142" y1="78" x2="158" y2="78" stroke="#1a1a1a" stroke-width="2"/>
+  </g>
+  
+  <!-- Light beams -->
+  <g stroke="#1a1a1a" stroke-width="2" fill="none" opacity="0.6">
+    <line x1="165" y1="95" x2="195" y2="65"/>
+    <line x1="170" y1="100" x2="205" y2="75"/>
+    <line x1="173" y1="107" x2="215" y2="90"/>
+    <line x1="135" y1="95" x2="105" y2="65"/>
+    <line x1="130" y1="100" x2="95" y2="75"/>
+    <line x1="127" y1="107" x2="85" y2="90"/>
+  </g>
+  
+  <!-- BA Letters - Background -->
+  <g fill="#1a1a1a" opacity="0.15">
+    <!-- Large B -->
+    <path d="M 85 180 L 85 120 Q 85 110 95 110 L 115 110 Q 125 110 125 120 Q 125 130 115 130 L 95 130 L 95 140 L 115 140 Q 130 140 130 155 Q 130 170 115 170 L 95 170 Q 85 170 85 160 Z M 95 118 L 95 128 L 110 128 Q 115 128 115 123 Q 115 118 110 118 Z M 95 148 L 95 162 L 112 162 Q 118 162 118 155 Q 118 148 112 148 Z"/>
+    <!-- Large A -->
+    <path d="M 135 170 L 155 110 L 165 110 L 185 170 L 175 170 L 170 155 L 150 155 L 145 170 Z M 153 145 L 167 145 L 160 125 Z"/>
+  </g>
+  
+  <!-- Rocks/Cliff base -->
+  <g fill="#1a1a1a">
+    <ellipse cx="150" cy="245" rx="40" ry="8"/>
+    <ellipse cx="130" cy="248" rx="15" ry="5"/>
+    <ellipse cx="170" cy="248" rx="15" ry="5"/>
+  </g>
+  
+  <!-- Ribbon/Banner at bottom -->
+  <g fill="#1a1a1a">
+    <path d="M 100 260 Q 150 275 200 260 L 200 270 Q 150 285 100 270 Z"/>
+  </g>
+</svg>

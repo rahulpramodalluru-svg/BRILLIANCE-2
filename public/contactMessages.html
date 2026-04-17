@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Messages - BRILLIANCE ACADEMY Admin</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="admin-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="admin-body">
+    <!-- Admin Sidebar -->
+    <aside class="admin-sidebar" id="adminSidebar">
+        <div class="sidebar-header">
+            <img src="images/logo.png" alt="BRILLIANCE ACADEMY Logo" class="sidebar-logo">
+            <div class="sidebar-title">
+                <span class="logo-main">BRILLIANCE</span>
+                <span class="logo-sub">ADMIN</span>
+            </div>
+            <button class="sidebar-toggle" aria-label="Toggle sidebar menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li class="nav-item" data-section="dashboard">
+                    <a href="admin.html">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-item" data-section="users">
+                    <a href="members.html">
+                        <i class="fas fa-users"></i>
+                        <span>Members</span>
+                    </a>
+                </li>
+                <li class="nav-item active" data-section="contacts">
+                    <a href="contactMessages.html">
+                        <i class="fas fa-envelope"></i>
+                        <span>Contact Messages</span>
+                    </a>
+                </li>
+                <li class="nav-item" data-section="analytics">
+                    <a href="analytics.html">
+                        <i class="fas fa-chart-bar"></i>
+                        <span>Analytics</span>
+                    </a>
+                </li>
+                <li class="nav-item" data-section="pending">
+                    <a href="admin.html#pending">
+                        <i class="fas fa-user-clock"></i>
+                        <span>Pending Approvals</span>
+                    </a>
+                </li>
+                <li class="nav-divider"></li>
+                <li class="nav-item logout">
+                    <a href="#">
+                        <i class="fas fa-sign-out-alt"></i>
+                        <span>Logout</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- Admin Main Content -->
+    <main class="admin-main" id="adminMain">
+        <!-- Top Bar -->
+        <header class="admin-topbar">
+            <div class="topbar-left">
+                <button class="mobile-sidebar-toggle" aria-label="Toggle sidebar menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h1 class="page-title" id="pageTitle">Contact Messages</h1>
+            </div>
+            <div class="topbar-right">
+                <div class="admin-profile">
+                    <div class="admin-avatar">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <div class="admin-info">
+                        <span class="admin-name">Administrator</span>
+                        <span class="admin-role">Super Admin</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Contacts Section -->
+        <section class="admin-content active" id="contactsSection">
+            <div class="section-header">
+                <h2><i class="fas fa-envelope"></i> Contact Messages</h2>
+                <div class="header-actions">
+                    <button class="btn-refresh">
+                        <i class="fas fa-sync-alt"></i> Refresh
+                    </button>
+                </div>
+            </div>
+
+            <!-- Filter by Status -->
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">
+                    All <span id="allCount">0</span>
+                </button>
+                <button class="filter-tab" data-filter="new">
+                    New <span id="newCount">0</span>
+                </button>
+                <button class="filter-tab" data-filter="read">
+                    Read <span id="readCount">0</span>
+                </button>
+                <button class="filter-tab" data-filter="replied">
+                    Replied <span id="repliedCount">0</span>
+                </button>
+            </div>
+
+            <!-- Contacts List -->
+            <div class="contacts-container" id="contactsContainer">
+                <div class="loading-contacts">
+                    <i class="fas fa-spinner fa-spin"></i> Loading messages...
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Contact Detail Modal -->
+    <div class="modal" id="contactModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Message Details</h3>
+                <button class="modal-close" aria-label="Close modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body" id="contactModalBody">
+            </div>
+            <div class="modal-footer">
+                <button class="btn-secondary">Close</button>
+                <button class="btn-primary" id="markRepliedBtn">
+                    <i class="fas fa-check"></i> Mark as Replied
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="adminToast" class="admin-toast"></div>
+
+    <script src="contactMessages.js"></script>
+</body>
+
+</html>

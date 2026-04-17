@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academics - BRILLIANCE ACADEMY</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Top Contact Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="contact-info">
+                <a href="tel:8501800842"><i class="fas fa-phone"></i> 8501800842</a>
+                <a href="mailto:brillianceacademy@gmail.com"><i class="fas fa-envelope"></i>
+                    brillianceacademy@gmail.com</a>
+            </div>
+            <div class="social-links">
+                <a href="https://www.instagram.com/brilliance_academy7?igsh=MXRtdWExeWlqeG83dQ==" target="_blank"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-google-play"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header with Logo and Navigation -->
+    <header class="header inner-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="BRILLIANCE ACADEMY Logo">
+                <div class="logo-text">
+                    <span class="logo-main">BRILLIANCE</span>
+                    <span class="logo-sub">ACADEMY</span>
+                </div>
+            </a>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li class="dropdown">
+                        <a href="academics.html" class="active">Academics <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#tuition">Tuition (5-10 Standards)</a>
+                            <div class="sub-dropdown">
+                                <a href="#plus-one-two">+1 and +2 <i class="fas fa-chevron-right"></i></a>
+                                <div class="sub-dropdown-content">
+                                    <a href="#jee-mains">JEE Mains</a>
+                                    <a href="#jee-advanced">JEE Advanced</a>
+                                    <a href="#neet">NEET</a>
+                                    <a href="#eapcet">EAPCET</a>
+                                </div>
+                            </div>
+                            <a href="#competitive-exams">Competitive Exams</a>
+                            <a href="#faculty">Faculty</a>
+                        </div>
+                    </li>
+                    <li><a href="sports.html">Sports</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li class="dropdown" id="memberDropdown">
+                        <a href="#members"><i class="fas fa-user-circle"></i> <span id="memberLabel">Members</span></a>
+                        <div class="dropdown-content" id="memberMenu">
+                            <a href="login.html" id="navLogin">Login</a>
+                            <a href="register.html" id="navRegister">Register</a>
+                            <a href="#" id="navLogout" style="display:none">Logout</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li class="mobile-dropdown">
+                <a href="academics.html">Academics <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-submenu">
+                    <li><a href="#tuition">Tuition (5-10)</a></li>
+                    <li><a href="#plus-one-two">+1 and +2</a></li>
+                    <li><a href="#competitive-exams">Competitive Exams</a></li>
+                    <li><a href="#faculty">Faculty</a></li>
+                </ul>
+            </li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li class="mobile-dropdown">
+                <a href="#members">Members <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-submenu" id="mobileMemberMenu">
+                    <li><a href="login.html" class="mobile-nav-login">Login</a></li>
+                    <li><a href="register.html" class="mobile-nav-register">Register</a></li>
+                    <li><a href="#" class="mobile-nav-logout" style="display:none">Logout</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header academics-header">
+        <div class="page-header-content">
+            <h1>Academics</h1>
+            <p>Comprehensive Educational Programs for Holistic Development</p>
+        </div>
+    </section>
+
+    <!-- Page Navigation -->
+    <div class="page-nav">
+        <div class="container">
+            <a href="#tuition" class="page-nav-link active">Tuition (5-10)</a>
+            <a href="#plus-one-two" class="page-nav-link">+1 and +2</a>
+            <a href="#competitive-exams" class="page-nav-link">Competitive Exams</a>
+            <a href="#faculty" class="page-nav-link">Faculty</a>
+        </div>
+    </div>
+
+    <!-- Tuition (5-10 Standards) -->
+    <section id="tuition" class="content-section page-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Tuition (5th to 10th Standard)</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="program-grid">
+                <div class="program-card">
+                    <i class="fas fa-calculator"></i>
+                    <h4>5th - 6th Standard</h4>
+                    <p>Building strong foundations in mathematics, science, and language skills with interactive
+                        learning methods.</p>
+                    <ul class="program-features">
+                        <li>Interactive learning sessions</li>
+                        <li>Strong foundation building</li>
+                        <li>Regular assessments</li>
+                    </ul>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-flask"></i>
+                    <h4>7th - 8th Standard</h4>
+                    <p>Exploring scientific concepts through practical experiments and critical thinking
+                        development.</p>
+                    <ul class="program-features">
+                        <li>Practical experiments</li>
+                        <li>Critical thinking focus</li>
+                        <li>Conceptual clarity</li>
+                    </ul>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-atom"></i>
+                    <h4>9th - 10th Standard</h4>
+                    <p>Comprehensive preparation for board examinations with focused guidance and regular
+                        assessments.</p>
+                    <ul class="program-features">
+                        <li>Board exam preparation</li>
+                        <li>Focused guidance</li>
+                        <li>Regular mock tests</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- +1 and +2 -->
+    <section id="plus-one-two" class="content-section bg-light page-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>+1 and +2 (Intermediate)</h2>
+                <div class="underline"></div>
+                <p class="section-subtitle">Excellence in Higher Secondary Education with Specialized Streams</p>
+            </div>
+
+            <div class="stream-cards">
+                <div id="jee-mains" class="stream-card">
+                    <i class="fas fa-cogs"></i>
+                    <h4>JEE Mains</h4>
+                    <p>Comprehensive preparation for Joint Entrance Examination Mains with expert faculty, regular
+                        tests, and doubt-clearing sessions. Our structured program covers Physics, Chemistry, and
+                        Mathematics with focus on conceptual understanding and problem-solving skills.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Expert faculty from IITs</li>
+                        <li><i class="fas fa-check"></i> Regular mock tests</li>
+                        <li><i class="fas fa-check"></i> Personalized feedback</li>
+                        <li><i class="fas fa-check"></i> Doubt-clearing sessions</li>
+                    </ul>
+                    <a href="contact.html" class="btn-secondary">Enquire Now</a>
+                </div>
+                <div id="jee-advanced" class="stream-card">
+                    <i class="fas fa-rocket"></i>
+                    <h4>JEE Advanced</h4>
+                    <p>Advanced preparation program for students targeting top IITs. Our intensive course includes
+                        higher-level problem solving, previous year analysis, and strategic preparation techniques.
+                    </p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Advanced problem solving</li>
+                        <li><i class="fas fa-check"></i> IIT-level testing</li>
+                        <li><i class="fas fa-check"></i> Rank prediction</li>
+                        <li><i class="fas fa-check"></i> Previous year analysis</li>
+                    </ul>
+                    <a href="contact.html" class="btn-secondary">Enquire Now</a>
+                </div>
+                <div id="neet" class="stream-card">
+                    <i class="fas fa-heartbeat"></i>
+                    <h4>NEET</h4>
+                    <p>Complete NEET preparation with Biology, Physics, and Chemistry focus. Our program ensures
+                        thorough coverage of NCERT concepts along with application-based learning for medical
+                        entrance success.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Medical entrance focused</li>
+                        <li><i class="fas fa-check"></i> Biology special emphasis</li>
+                        <li><i class="fas fa-check"></i> Regular evaluations</li>
+                        <li><i class="fas fa-check"></i> NCERT coverage</li>
+                    </ul>
+                    <a href="contact.html" class="btn-secondary">Enquire Now</a>
+                </div>
+                <div id="eapcet" class="stream-card">
+                    <i class="fas fa-university"></i>
+                    <h4>EAPCET</h4>
+                    <p>State-level engineering entrance preparation with focused coaching on Telangana/Andhra
+                        Pradesh engineering college admissions. Comprehensive coverage of intermediate syllabus with
+                        exam-oriented training.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> State-specific preparation</li>
+                        <li><i class="fas fa-check"></i> Local expert faculty</li>
+                        <li><i class="fas fa-check"></i> Previous year papers</li>
+                        <li><i class="fas fa-check"></i> Exam-oriented training</li>
+                    </ul>
+                    <a href="contact.html" class="btn-secondary">Enquire Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Competitive Exams -->
+    <section id="competitive-exams" class="content-section page-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Competitive Exams</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="competitive-grid">
+                <div class="competitive-item">
+                    <h4><i class="fas fa-star"></i> NTSE</h4>
+                    <p>National Talent Search Examination preparation for class 10 students. Our comprehensive program
+                        covers all aspects of NTSE including MAT and SAT preparation.</p>
+                    <ul>
+                        <li>Expert guidance</li>
+                        <li>Mock tests</li>
+                        <li>Study materials</li>
+                    </ul>
+                </div>
+                <div class="competitive-item">
+                    <h4><i class="fas fa-star"></i> Olympiads</h4>
+                    <p>Mathematical and Science Olympiad preparation and training. We help students excel in various
+                        olympiads at national and international levels.</p>
+                    <ul>
+                        <li>IMO preparation</li>
+                        <li>NSO training</li>
+                        <li>Practice sessions</li>
+                    </ul>
+                </div>
+                <div class="competitive-item">
+                    <h4><i class="fas fa-star"></i> KVPY</h4>
+                    <p>Kishore Vaigyanik Protsahan Yojana preparation program for aspiring scientists and researchers.
+                        Focused preparation for science stream students.</p>
+                    <ul>
+                        <li>Science focus</li>
+                        <li>Research orientation</li>
+                        <li>Interview preparation</li>
+                    </ul>
+                </div>
+                <div class="competitive-item">
+                    <h4><i class="fas fa-star"></i> Foundation Courses</h4>
+                    <p>Building strong foundation for future competitive success. Our foundation courses prepare
+                        students from an early stage for various competitive exams.</p>
+                    <ul>
+                        <li>Early start</li>
+                        <li>Strong basics</li>
+                        <li>Continuous assessment</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Faculty -->
+    <section id="faculty" class="content-section bg-light page-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Faculty</h2>
+                <div class="underline"></div>
+                <p class="section-subtitle">Learn from the Best Minds in Education</p>
+            </div>
+            <div class="faculty-grid">
+                <div class="faculty-card">
+                    <div class="faculty-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h4>IIT Qualified Teachers</h4>
+                    <p>Experienced faculty from premier IITs with proven track record</p>
+                </div>
+                <div class="faculty-card">
+                    <div class="faculty-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h4>Medical Experts</h4>
+                    <p>NEET specialists with medical background and teaching experience</p>
+                </div>
+                <div class="faculty-card">
+                    <div class="faculty-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h4>Board Exam Experts</h4>
+                    <p>Experienced teachers focused on board examination success</p>
+                </div>
+                <div class="faculty-card">
+                    <div class="faculty-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h4>Competitive Exam Trainers</h4>
+                    <p>Specialized trainers for NTSE, Olympiads, and other competitions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page Navigation -->
+    <div class="page-nav-footer">
+        <div class="container">
+            <a href="about.html" class="page-nav-btn prev">
+                <i class="fas fa-arrow-left"></i> Previous: About Us
+            </a>
+            <a href="sports.html" class="page-nav-btn">
+                Next: Sports <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Brilliance Academy</h3>
+                    <p>Nurturing Future Leaders Through Excellence in Education</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="academics.html">Academics</a></li>
+                        <li><a href="sports.html">Sports</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 8501800842</li>
+                        <li><i class="fas fa-envelope"></i> brillianceacademy@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> India</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

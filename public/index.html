@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRILLIANCE ACADEMY - Excellence in Education</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Top Contact Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="contact-info">
+                <a href="tel:8501800842"><i class="fas fa-phone"></i> 8501800842</a>
+                <a href="mailto:brillianceacademy@gmail.com"><i class="fas fa-envelope"></i>
+                    brillianceacademy@gmail.com</a>
+            </div>
+            <div class="social-links">
+                <a href="https://www.instagram.com/brilliance_academy7?igsh=MXRtdWExeWlqeG83dQ==" target="_blank"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-google-play"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header with Logo and Navigation -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="BRILLIANCE ACADEMY Logo">
+                <div class="logo-text">
+                    <span class="logo-main">BRILLIANCE</span>
+                    <span class="logo-sub">ACADEMY</span>
+                </div>
+            </a>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li class="dropdown">
+                        <a href="academics.html">Academics <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="academics.html#tuition">Tuition (5-10 Standards)</a>
+                            <div class="sub-dropdown">
+                                <a href="academics.html#plus-one-two">+1 and +2 <i class="fas fa-chevron-right"></i></a>
+                                <div class="sub-dropdown-content">
+                                    <a href="academics.html#jee-mains">JEE Mains</a>
+                                    <a href="academics.html#jee-advanced">JEE Advanced</a>
+                                    <a href="academics.html#neet">NEET</a>
+                                    <a href="academics.html#eapcet">EAPCET</a>
+                                </div>
+                            </div>
+                            <a href="academics.html#competitive-exams">Competitive Exams</a>
+                            <a href="academics.html#faculty">Faculty</a>
+                        </div>
+                    </li>
+                    <li><a href="sports.html">Sports</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li class="dropdown" id="memberDropdown">
+                        <a href="#members"><i class="fas fa-user-circle"></i> <span id="memberLabel">Members</span></a>
+                        <div class="dropdown-content" id="memberMenu">
+                            <a href="login.html" id="navLogin">Login</a>
+                            <a href="register.html" id="navRegister">Register</a>
+                            <a href="#" id="navLogout" style="display:none">Logout</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li class="mobile-dropdown">
+                <a href="academics.html">Academics <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-submenu">
+                    <li><a href="academics.html#tuition">Tuition (5-10)</a></li>
+                    <li><a href="academics.html#plus-one-two">+1 and +2</a></li>
+                    <li><a href="academics.html#competitive-exams">Competitive Exams</a></li>
+                    <li><a href="academics.html#faculty">Faculty</a></li>
+                </ul>
+            </li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li class="mobile-dropdown">
+                <a href="#members">Members <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-submenu" id="mobileMemberMenu">
+                    <li><a href="login.html" class="mobile-nav-login">Login</a></li>
+                    <li><a href="register.html" class="mobile-nav-register">Register</a></li>
+                    <li><a href="#" class="mobile-nav-logout" style="display:none">Logout</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Hero Section with Slider -->
+    <section class="hero-section">
+        <div class="slider">
+            <div class="slide active" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <div class="slide-content">
+                    <h1><span class="welcome-text"> Welcome to</span><br>BRILLIANCE ACADEMY</h1>
+                    <p>Nurturing Future Leaders Through Excellence in Education</p>
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <span class="hero-stat-number">2000+</span>
+                            <span class="hero-stat-label">Students Enrolled</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="hero-stat-number">5+</span>
+                            <span class="hero-stat-label">Years of Excellence</span>
+                        </div>
+                    </div>
+                    <a href="about.html" class="btn-primary">Learn More</a>
+                </div>
+            </div>
+            <div class="slide" style="background: linear-gradient(130deg, #f093fb 0%, #f5576c 100%);">
+                <div class="slide-content">
+                    <h1>Excellence in Academics</h1>
+                    <p>Comprehensive Programs from 5th Standard to +2 Excellence</p>
+                    <a href="academics.html" class="btn-primary">Explore Programs</a>
+                </div>
+            </div>
+            <div class="slide" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                <div class="slide-content">
+                    <h1>Champions in Sports</h1>
+                    <p>Building Winners - From Classroom to Competition Ground</p>
+                    <a href="sports.html" class="btn-primary">Discover Sports</a>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="slider-btn prev" onclick="changeSlide(-1)"><i class="fas fa-chevron-left"></i></button>
+            <div class="slider-dots">
+                <span class="dot active" onclick="goToSlide(0)"></span>
+                <span class="dot" onclick="goToSlide(1)"></span>
+                <span class="dot" onclick="goToSlide(2)"></span>
+            </div>
+            <button class="slider-btn next" onclick="changeSlide(1)"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>2000+</h3>
+                    <p>Students Enrolled</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <h3>30+</h3>
+                    <p>Expert Faculty</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-star"></i>
+                    <h3>5+</h3>
+                    <p>Years Excellence</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Overview -->
+    <section class="content-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Programs</h2>
+                <div class="underline"></div>
+                <p class="section-subtitle">Explore Our Comprehensive Educational Programs</p>
+            </div>
+            <div class="programs-overview">
+                <div class="program-overview-card" onclick="location.href='academics.html#tuition'">
+                    <div class="program-icon">
+                        <i class="fas fa-book-reader"></i>
+                    </div>
+                    <h3>Tuition (5-10)</h3>
+                    <p>Strong foundation building for young learners with interactive and comprehensive curriculum.</p>
+                    <span class="program-link">Learn More <i class="fas fa-arrow-right"></i></span>
+                </div>
+                <div class="program-overview-card" onclick="location.href='academics.html#plus-one-two'">
+                    <div class="program-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>+1 and +2 (Intermediate)</h3>
+                    <p>Expert preparation for JEE, NEET, EAPCET and board examinations with proven results.</p>
+                    <span class="program-link">Learn More <i class="fas fa-arrow-right"></i></span>
+                </div>
+                <div class="program-overview-card" onclick="location.href='sports.html'">
+                    <div class="program-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Archery Training</h3>
+                    <p>State and national level archery championship training with professional coaches.</p>
+                    <span class="program-link">Learn More <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="content-section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Brilliance Academy</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="why-choose-grid">
+                <div class="why-choose-item">
+                    <div class="why-choose-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h4>Proven Results</h4>
+                    <p>Consistent 100% results in board examinations and top ranks in competitive exams</p>
+                </div>
+                <div class="why-choose-item">
+                    <div class="why-choose-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h4>Expert Faculty</h4>
+                    <p>IIT qualified and experienced teachers dedicated to student success</p>
+                </div>
+                <div class="why-choose-item">
+                    <div class="why-choose-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h4>Personal Attention</h4>
+                    <p>Small batch sizes ensuring individual attention to every student</p>
+                </div>
+                <div class="why-choose-item">
+                    <div class="why-choose-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h4>Modern Infrastructure</h4>
+                    <p>State-of-the-art facilities including labs, library, and sports amenities</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Begin Your Journey?</h2>
+                <p>Join Brilliance Academy and unlock your full potential</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn-primary">Contact Us</a>
+                    <a href="academics.html" class="btn-secondary">View Programs</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page Navigation -->
+    <div class="home-page-nav">
+        <div class="container">
+            <a href="about.html" class="home-page-link">
+                <i class="fas fa-info-circle"></i>
+                <span>About Us</span>
+                <p>Learn about our academy, vision, and achievements</p>
+            </a>
+            <a href="academics.html" class="home-page-link">
+                <i class="fas fa-book"></i>
+                <span>Academics</span>
+                <p>Explore our academic programs and courses</p>
+            </a>
+            <a href="sports.html" class="home-page-link">
+                <i class="fas fa-running"></i>
+                <span>Sports</span>
+                <p>Discover our sports programs and facilities</p>
+            </a>
+            <a href="contact.html" class="home-page-link">
+                <i class="fas fa-envelope"></i>
+                <span>Contact</span>
+                <p>Get in touch with us for admissions</p>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Brilliance Academy</h3>
+                    <p>Nurturing Future Leaders Through Excellence in Education</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="academics.html">Academics</a></li>
+                        <li><a href="sports.html">Sports</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 8501800842</li>
+                        <li><i class="fas fa-envelope"></i> brillianceacademy@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> India</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
